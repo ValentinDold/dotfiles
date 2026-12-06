@@ -86,7 +86,7 @@
   # --- Homebrew apps --------------------------------------------------------------
   homebrew = {
     enable = true;
-    casks = [ "firefox" "discord" "iina" "anki" "signal" "spotify" "syncthing-app" ];
+    casks = [ "firefox" "greycard" "discord" "iina" "anki" "signal" "spotify" "syncthing-app" ];
     onActivation.cleanup = "uninstall";
   };
 }
