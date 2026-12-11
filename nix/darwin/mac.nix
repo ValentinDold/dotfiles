@@ -95,6 +95,6 @@
   homebrew = {
     enable = true;
     casks = [ "firefox" "visual-studio-code" "greycard" "discord" "iina" "anki" "signal" "spotify" "syncthing-app" ];
-    onActivation.cleanup = "uninstall";
+    onActivation = { autoUpdate = true; upgrade = true; cleanup = "uninstall"; };
   };
 }
