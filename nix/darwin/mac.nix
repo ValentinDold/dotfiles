@@ -83,6 +83,14 @@
     RunAtLoad = true;
   };
 
+  # --- Sounds -----------------------------------------------------------------
+  system.defaults.CustomUserPreferences = {
+    "com.apple.PowerChime".ChimeOnNoHardware = true;              # no sound when plugging in power
+    "com.apple.systemsound"."com.apple.sound.uiaudio.enabled" = 0; # no UI sound effects
+  };
+  system.defaults.NSGlobalDomain."com.apple.sound.beep.feedback" = 0; # no volume feedback sound
+  system.startup.chime = false;                                     # no startup sound
+
   # --- Homebrew apps --------------------------------------------------------------
   homebrew = {
     enable = true;
